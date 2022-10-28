@@ -7,3 +7,4 @@ Comment | Description | Commit Shortcut
 | :--- | :--- | :---:
 Environment Setup | Git init and install ts-node | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/cecc4bf20c12ac2b6a3dc20b4722cf77085167d9)
 Install NPM Axios package | Simple nmp install | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/731a2fe83e03ba2618f8e54617d1c9db30f83e33)
+Fetch data using axios | This commit shows a simple example of using `axios` to fetch data from an API. It also shows how to run a TS script using Node and the `ts-node` package | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/7ec7d82062dcbf8679d1f03cd340a0a96980eea3)
