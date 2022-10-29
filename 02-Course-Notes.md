@@ -1,5 +1,5 @@
 ## Branch Name
-[section-1](https://github.com/monello/udemy-ts-complete-dev-guide/tree/section-1)
+[section-1](https://github.com/monello/udemy-ts-complete-dev-guide/tree/section-1) - This branch was started in section 1 of the course but re-used through multiple sections, so the name is a tad misleading. I should have just called it "project-1"
 
 ## Key Commits
 
