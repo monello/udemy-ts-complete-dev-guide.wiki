@@ -15,5 +15,6 @@ In short: The above strategy will help us implement more reusable code.
 * `private` means it is accessible only by methods in the same class and methods in classes that inherit from this class
 
 Firstly, this is a TypeScript-only feature, JS does not provide this.
+
 Secondly, these modifiers are in no way an implementation of application security! It is an access-management system where Developers can "hide" methods and properties that should not be accessible outside a class for technical reasons.
 
