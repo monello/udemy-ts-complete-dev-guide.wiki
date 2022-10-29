@@ -12,3 +12,4 @@ Destructuring and Type objects | This commit shows an example of how to destruct
 Complex Destructure and Type | Destructuring and annotating (typing) more complex object properties | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/64a7c1792f54244e0141c072589def5fd0e5176a)
 Typing multi-dimensional Arrays | This commit shows how to annotate a multi-dimensional array | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/021e81fb4bc19feb40da7735946451d5a9cba188)
 Typing arrays with multiple types | This commit shows how to annotate an array that can contain multiple data types | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/266a9c0563f07207cc5fc3932f6ee5dd5faf1232)
+Typing Tuples | And example of typing Tuples and also Type-aliassing | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/76da2e678b007eb4a7185edcf8e9358d1dfe3493)
