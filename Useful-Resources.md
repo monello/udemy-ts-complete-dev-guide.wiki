@@ -6,6 +6,7 @@ List useful additional and supporting materials here.
 
 # Resources
 [Free fake API for testing and prototyping.](https://jsonplaceholder.typicode.com/)
+
 Generate Fake data with Faker
  * [Github repo](https://github.com/faker-js/faker#typescript-support)
  * [Guide](https://fakerjs.dev/guide/)
