@@ -1,1 +1,1 @@
-Course Learning Points
+[01 - Course Prep](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/01-Course-Prep)
