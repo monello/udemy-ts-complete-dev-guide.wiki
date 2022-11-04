@@ -10,6 +10,7 @@
 * [General Strategy for Reusable Code in TS](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---General-Strategy-for-reusable-Code-in-TS)
 * [Instance Method Modifiers - public, private, protected](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Instance-Method-Modifiers)
 * [Implicit Type Checking - The Gatekeeper pattern](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Implicit-Type-Checking)
+* [Classes and the implements clause](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Classs-and-the-implements-clause)
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
