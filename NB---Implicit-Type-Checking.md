@@ -4,7 +4,7 @@ You can use interfaces to ensure that classes/objects comply with a certain Inte
 
 The reason you want to do this is to get the proper TS support in helping to find problems up-front (while developing) if you as a developer attempt to use one class with another that is not compatible.
 
-An example from the "maps" project:
+### An example from the course: "maps" project:
 
 The `CustomMap` class contains a method called `addMarker()`. This method takes an object and extracts the location details (longitude and latitude) from the passed object and adds it to the map as a pin (map marker).
 
@@ -23,6 +23,32 @@ This interface (Custom Type) is then applied to the argument of the `addMarker()
 Now, if you call the `addMarker()` method from anywhere and attempt to pass in an argument that is an object without the correct `location` property TS can warn you instantly. 
 
 If your editor does not warn you, the TSC compiler most certainly will.
+
+## Why is it called "implicit" type-checking?
+
+Well, the benefit of doing the type-checking in this way, instead of adding a long Union-join type to the argument of the `addMarker()` method is that the `CustomMap` class and specifically the `addMarker()` method is not dependent on the classes that want to use it.
+
+### An example from the course: "maps" project:
+
+Before the `Mappable` interface was created we got our Type-checking in place by stringing up the `User` and `Company` classes as a Union type on the `addMarker()` method's argument like this:
+
+```
+addMarker(mappable: User | Company) {
+```
+
+This required 2 changes to this `CustomMap.ts` file each time we have a new class that wants to use the `addMarker()` method (or if we remove a class that doesn't want to use it any more)
+
+1. At the top of the file we need to add/remove the import to the Class
+2. In the Union type we need to add/remove the class
+
+This is not very scalable.
+
+With the new pattern we import the `Mappable` ONCE and type the argument to the function ONCE and then from there on forward it is the job of each Class that want to use this function to comply with the `Mappable` interface.
+
+So... instead of the developers having to explicitly list each class that can use the method, the classes each just have to have the proper `location` property added and TypeScript will automatically do the checks for us (IMPLICITLY).
+
+This decouples the Classes from each other, so each class can take care of itself with no need to edit one class when aother changes
+
 
 ## Summary
 
