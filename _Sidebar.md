@@ -12,6 +12,7 @@
 * [Implicit Type Checking - The Gatekeeper pattern](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Implicit-Type-Checking)
 * [Classes and the implements clause](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Classs-and-the-implements-clause)
 * [Class properties and the constructor function](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Class-properties-and-the-constructor-function)
+* [Union Types and Type Guards]()
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
