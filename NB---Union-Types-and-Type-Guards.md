@@ -2,4 +2,4 @@ I will hopefully expand on this later, but for now, this commit explains a lot a
 
 Relevant commit: https://github.com/monello/udemy-ts-complete-dev-guide/commit/ebf09dc62a10b9746f497f2a50095cb9f1505f4a
 
-And also: https://github.com/monello/udemy-ts-complete-dev-guide/commit/ebf09dc62a10b9746f497f2a50095cb9f1505f4a
+And also: https://github.com/monello/udemy-ts-complete-dev-guide/commit/64cb68749b9d2c62d3984c56d7699d2abf59fc59
