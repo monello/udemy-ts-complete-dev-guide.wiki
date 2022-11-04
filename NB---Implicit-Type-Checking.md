@@ -57,3 +57,6 @@ In this pattern, the `Mappable` interface acts as a Gatekeeper to the `addMarker
 ## Relevant Commits
 * https://github.com/monello/udemy-ts-complete-dev-guide/commit/014461813575d2dcabb9620eda7f6f4f941d42f9
 
+## Also see: 
+* The "Open Closed Design Principle" discussed here: https://dzone.com/articles/10-coding-principles-every-programmer-should-learn
+
