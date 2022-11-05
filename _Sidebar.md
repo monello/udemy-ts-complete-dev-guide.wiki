@@ -13,6 +13,7 @@
 * [Classes and the implements clause](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Classs-and-the-implements-clause)
 * [Class properties and the constructor function](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Class-properties-and-the-constructor-function)
 * [Union Types and Type Guards](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Union-Types-and-Type-Guards)
+* [Interfaces vs Inheritance & Abstract Classes](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Interfaces-vs-Inheritance-&-Abstract-Classes)
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
