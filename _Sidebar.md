@@ -15,6 +15,7 @@
 * [Class properties and the constructor function](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Class-properties-and-the-constructor-function)
 * [Union Types and Type Guards](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Union-Types-and-Type-Guards)
 * [Interfaces vs Inheritance & Abstract Classes](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Interfaces-vs-Inheritance-&-Abstract-Classes)
+* [The `enum` in TypeScript](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---The-enum-in-TypeScript)
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
