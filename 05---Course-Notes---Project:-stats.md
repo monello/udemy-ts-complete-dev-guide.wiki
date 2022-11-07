@@ -5,4 +5,5 @@
 
 Comment | Description | Commit Shortcut
 | :--- | :--- | :---:
-Project Setup | TODO| [:octocat:]()
+Use NodeJs `js` module | This commits shows how to set-up and use the `fs` module of NodeJS, specifically the need to import **Type Definition** files | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/345e73ff87cd1a7e92feb60b589220eae04bae40) [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/148876b2c0235426d06e5301562066cd59d4b6bb) [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/fb9adf48d4386b12e5d383e7a85e721c40d51de5)
+Enums for Self-documenting code | A few commits showing how and why to use the `enum` type | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/caf2a28ea13c3d0578a4a90dbccc8d6002401463)
