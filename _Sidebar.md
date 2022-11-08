@@ -16,6 +16,7 @@
 * [Union Types and Type Guards](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Union-Types-and-Type-Guards)
 * [Interfaces vs Inheritance & Abstract Classes](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Interfaces-vs-Inheritance-&-Abstract-Classes)
 * [The `enum` in TypeScript](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---The-enum-in-TypeScript)
+* [Usecase for a `tuple`](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Usecase-for-a-%60tuple%60)
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
