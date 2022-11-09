@@ -1,0 +1,37 @@
+# Generics in TypeScript
+
+* Like function argument, but for the types in class/function definitions
+* Allows us to define the type of a property/argument/return value at a future point
+* Used heavily when writing reusable code
+
+So think of a generic as an argument that you can pass to a class that deals only in Types.
+See it as a placeholder for a Type annotation that will be used inside the class, but we don't have to be "SPECIFIC" about the type when we define the class we can be "GENERIC" and pass in the actual type when the class is being instantiated.
+I like the lecturer's comment: Think of a Generic as an argument to a class. Except where normal arguments are passed in, inside the parenthesis of the class `constructor()` method, Generics need to be passed in. inside a set of angle brackets.
+This is how the class knows when we are sending it a generic vs when we are sending it normal arguments.
+Just as arguments are just named placeholders that we only send the value of when we instantiate the class, so are generic, in the exact same way only placeholders for a Type that will be sent in when we instantiate a class.
+And in the same 
+It really is as simple as that.
+
+```typescript
+class someClass<GenericType> { 
+    constructor(private argumentName GenericType) {}
+    
+    someMethod(): GenericType {
+        return this.argumentName
+    }
+}
+```
+
+... except the convention (not the rule) in TS is to name Generics with a single character `T`, and if there are multiple they simply go up the alphabet
+
+```typescript
+class someClass<T, U> { 
+    foo: U
+
+    constructor(private argumentName T) {}
+    
+    someMethod(): T {
+        return this.argumentName
+    }
+}
+```
