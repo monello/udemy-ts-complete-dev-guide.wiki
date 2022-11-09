@@ -41,3 +41,7 @@ class someClass<T, U> {
     }
 }
 ```
+
+## Resources
+
+Section 11 - Video 118. Variable Types with Generics has a beautiful explanation in helping to understand the concept of Generics
