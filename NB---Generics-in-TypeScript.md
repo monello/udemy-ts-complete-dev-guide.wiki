@@ -42,7 +42,9 @@ console.log(stringObject.someMethod()); // "some string"
 
 ```typescript
 class someClass<T, U> { 
-    constructor(private argumentName T, public foo U) {}
+    foo U
+
+    constructor(private argumentName T) {}
     
     someMethod(): T {
         return this.argumentName
@@ -50,14 +52,16 @@ class someClass<T, U> {
 }
 
 // instantiate the class
-const fooObject = new someClass<string, number>("some string", 1);
-console.log(fooObject.foo); // 1
+const fooObject = new someClass<string, number>("some string");
+fooObject.foo = 123;
+console.log(fooObject.foo); // 123
 console.log(fooObject.someMethod()); // "some string"
 
 // instantiate another object from the same class
-const barObject = new someClass<string, boolean>("some string", true);
-console.log(fooObject.foo); // true
-console.log(fooObject.someMethod()); // "some string"
+const barObject = new someClass<string, boolean>("some string");
+barObject.foo = true;
+console.log(barObject.foo); // true
+console.log(barObject.someMethod()); // "some string"
 ```
 
 ## Resources
