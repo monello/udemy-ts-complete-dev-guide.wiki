@@ -21,7 +21,7 @@ It really is as simple as that.
 ```typescript
 // define a class that uses a Generic
 class someClass<GenericType> { 
-    constructor(private argumentName GenericType) {}
+    constructor(private argumentName: GenericType) {}
     
     someMethod(): GenericType {
         return this.argumentName
@@ -42,9 +42,9 @@ console.log(stringObject.someMethod()); // "some string"
 
 ```typescript
 class someClass<T, U> { 
-    foo U
+    foo: U
 
-    constructor(private argumentName T) {}
+    constructor(private argumentName: T) {}
     
     someMethod(): T {
         return this.argumentName
@@ -63,6 +63,15 @@ barObject.foo = true;
 console.log(barObject.foo); // true
 console.log(barObject.someMethod()); // "some string"
 ```
+
+![image](https://user-images.githubusercontent.com/187608/200898869-a02c91d0-a8c6-4dc6-92f6-4ce233172f40.png)
+
+![image](https://user-images.githubusercontent.com/187608/200898932-44777d89-169b-41c6-9019-1e0d424df17c.png)
+
+![image](https://user-images.githubusercontent.com/187608/200899366-c9ea2468-61dd-47b6-893c-d75ab8be2af2.png)
+
+![image](https://user-images.githubusercontent.com/187608/200899439-611ffae3-99cb-4c58-8097-9705c16b1440.png)
+
 
 ## Resources
 
