@@ -19,6 +19,7 @@ In the same way, as arguments are used as variables throughout the body of the c
 It really is as simple as that.
 
 ```typescript
+// define a class that uses a Generic
 class someClass<GenericType> { 
     constructor(private argumentName GenericType) {}
     
@@ -26,6 +27,13 @@ class someClass<GenericType> {
         return this.argumentName
     }
 }
+
+// instantiate the class
+const numberObject = new someClass<number>();
+
+// instantiate another object from the same class
+const stringObject = new someClass<string>();
+
 ```
 
 ... except the convention (not the rule) in TS is to name Generics with a single character `T`, and if there are multiple they simply go up the alphabet
@@ -40,6 +48,12 @@ class someClass<T, U> {
         return this.argumentName
     }
 }
+
+// instantiate the class
+const fooObject = new someClass<number, string>();
+
+// instantiate another object from the same class
+const barObject = new someClass<string, boolean>();
 ```
 
 ## Resources
