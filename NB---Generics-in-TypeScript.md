@@ -29,10 +29,10 @@ class someClass<GenericType> {
 }
 
 // instantiate the class
-const numberObject = new someClass<number>();
+const numberObject = new someClass<number>(123);
 
 // instantiate another object from the same class
-const stringObject = new someClass<string>();
+const stringObject = new someClass<string>("some string");
 
 ```
 
@@ -50,10 +50,10 @@ class someClass<T, U> {
 }
 
 // instantiate the class
-const fooObject = new someClass<number, string>();
+const fooObject = new someClass<number, string>("some string:);
 
 // instantiate another object from the same class
-const barObject = new someClass<string, boolean>();
+const barObject = new someClass<string, boolean>("some string", true);
 ```
 
 ## Resources
