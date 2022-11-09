@@ -30,9 +30,11 @@ class someClass<GenericType> {
 
 // instantiate the class
 const numberObject = new someClass<number>(123);
+console.log(numberObject.someMethod()); // 123
 
 // instantiate another object from the same class
 const stringObject = new someClass<string>("some string");
+console.log(stringObject.someMethod()); // "some string"
 
 ```
 
@@ -40,9 +42,7 @@ const stringObject = new someClass<string>("some string");
 
 ```typescript
 class someClass<T, U> { 
-    foo: U
-
-    constructor(private argumentName T) {}
+    constructor(private argumentName T, public foo U) {}
     
     someMethod(): T {
         return this.argumentName
@@ -50,10 +50,14 @@ class someClass<T, U> {
 }
 
 // instantiate the class
-const fooObject = new someClass<number, string>("some string:);
+const fooObject = new someClass<string, number>("some string", 1);
+console.log(fooObject.foo); // 1
+console.log(fooObject.someMethod()); // "some string"
 
 // instantiate another object from the same class
 const barObject = new someClass<string, boolean>("some string", true);
+console.log(fooObject.foo); // true
+console.log(fooObject.someMethod()); // "some string"
 ```
 
 ## Resources
