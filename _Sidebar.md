@@ -18,6 +18,7 @@
 * [The `enum` in TypeScript](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---The-enum-in-TypeScript)
 * [Usecase for a `tuple`](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Usecase-for-a-%60tuple%60)
 * [Generics in TypeScript](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Generics-in-TypeScript)
+* [Inheritance vs Composition](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---Inheritance-vs-Composition)
 
 **Useful Resources**
 * [Useful Resources](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/Useful-Resources)
