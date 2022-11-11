@@ -1,0 +1,44 @@
+# Inheritance vs Composition
+
+## Inheritance
+
+A parent class (superclass) that has some core functionality.
+A child class `extends` the parent class and inherits all the functionality that the parent class has and can add its own logic (and probably will) that makes it unique (the reason it was created as a separate class)
+A parent class can be a normal class or an `abstract` class.
+An `abstract` class acts as a "template" for child classes
+ * It cannot be instantiated
+ * Its methods can be "normal" or `abstract` too
+ * When a method is set as `abstract` it only describes the name, arguments and relevant type annotations, it does not have a method body, hence the name "abstract"
+ * Normal methods and properties get inherited and abstract methods must be manually created in the child classes
+ * You can think of `abstract` methods as a promise given by the abstract parent class that this method WILL exist on any classes that extend it or alternatively think of it as a rule being declared saying that if you want to extend this class you MUST manually implement all abstract methods. The rest you get for free
+Inheritance creates a close relationship between classes: Parent and child
+If a child class creates its own version of a method that exists in the parent class, it is "overriding" that parent-method
+If a child method implements a `constructor()` method (essentially overriding the parent `constructor()`) then this child-constructor MUST call the `super()` method inside it to manually call the parent `constructor()`. If the child class does not implement the `constructor()` method explicitly then it will all be done automatically (implicitly)
+
+### Examples from the project (The files from solution 1 are applicable)
+
+The `CsvFileReader` class was turned into an `abstract` class and the `MatchReader` class was inherited from it (extends `CsvFileReader` class). 
+All the "normal" methods and properties defined in `CsvFileReader` will be available directly on the `MatchReader` Child class (as if they are defined directly on the child class)
+The `MatchReader` class is forced to provide its own implementation of the `mapRow()` `abstract` class.
+
+## Composition
+
+Here we have a class that contains some functionality that we want to be able to use from other classes, but we don't want to link the classes so explicitly as with inheritance.
+The code reuse here is accomplished with interfaces.
+An `interface` will describe the minimum properties and methods a class or classes must have (satisfy) in order to use the functionality of a class that implements this interface.
+At first, this might sound like potential code duplication - a bunch of classes that must have the same methods and properties as described in an interface, but keep in mind that the reason you'll implement this approach is that the function bodies (implementations) of each of these "duplicated" methods will be very unique to that class.
+
+### Examples from the project (The files from solution 2 are applicable)
+
+The `MatchReader` class implements the `DataReader` interface on its `reader` property.
+This `reader` property is required as a parameter when instantiating the `MatchReader` class. This means that when the `MatchReader` class is instantiated you have to send an object as an argument that satisfies the `DataReader` interface.
+For this project, the `CsvFileReader` satisfies the interface so an object of this class can be used as an argument to the `MatchReader` class
+
+## Mnemonic to help understand the differences
+
+**Inheritance**: Characterized by an **"is a"** relationship between two classes
+From solution 1: `MatchReader` **is a** `CsvFileReader` because it has all the methods and properties (by way of inheritance) that `CsvFileReader` has
+
+
+**Composition**: Characterized by a **"has a"** relationship between two classes
+From solution 2: `MatchReader` **has a** reference to an outside class (in this case the `CsvFileReader` (by way of an interface) so when we use the `load()` method the actually work is delegated to the referenced class that can handle the special instructions specific to that file-type
