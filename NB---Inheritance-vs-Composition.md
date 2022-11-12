@@ -1,5 +1,10 @@
 # Inheritance vs Composition
 
+![image](https://user-images.githubusercontent.com/187608/201457848-7e194519-6923-4146-9e66-ec592e686ebf.png)
+
+![image](https://user-images.githubusercontent.com/187608/201457868-a2ea6828-c1c2-4bb0-a8e0-949c2d8d5253.png)
+
+
 ## Inheritance
 
 A parent class (superclass) that has some core functionality.
