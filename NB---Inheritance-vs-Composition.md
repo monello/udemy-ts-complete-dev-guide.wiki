@@ -61,4 +61,7 @@ We could rather abandon the Inheritance idea and implement Composition
 
 ![image](https://user-images.githubusercontent.com/187608/201459471-4f59395d-32e0-4eb2-b16c-3233da127567.png)
 
+Make separate `Wall` and `Window` classes, that each implement the `Shape` `interface` to represent the dimensions property. 
+We then pass in a reference to the relevant Shape type when we instantiate the `Wall` or ~Window` objects. In other word when we instantiate these object we pass in the shape as an object of either `Rectangle` or `Round` that must satisfy the `Shape` interface in order to be used as the `dimensions` property.
 
+Now if we want to to calculate the `area` of the given shape we call `this.dimensions.shape()`, which delegates the action to the shape object that was passed in to calculate the area with the algorithm relevant to the given shape.
