@@ -53,7 +53,7 @@ From solution 2: `MatchReader` **has a** reference to an outside class (in this 
 
 ![image](https://user-images.githubusercontent.com/187608/201458424-76e4c4e0-e261-4744-9e45-a584ed9201d8.png)
 
-Seems like a good solution so far... but what if we want a round shaped window, then the above suddenly doesn't work for anymore and we have to do the following.
+Seems like a good solution so far... but what if we want a round-shaped window, then the above suddenly doesn't work anymore and we have to do the following.
 
 ![image](https://user-images.githubusercontent.com/187608/201458574-010403e5-170f-4cdb-8045-b6da90291b66.png)
 
