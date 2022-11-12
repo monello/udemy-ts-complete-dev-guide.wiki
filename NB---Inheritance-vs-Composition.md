@@ -64,4 +64,8 @@ We could rather abandon the Inheritance idea and implement Composition
 Make separate `Wall` and `Window` classes, that each implement the `Shape` `interface` to represent the dimensions property. 
 We then pass in a reference to the relevant Shape type when we instantiate the `Wall` or `Window` objects. In other word when we instantiate these object we pass in the shape as an object of either `Rectangle` or `Circle` that must satisfy the `Shape` interface in order to be used as the `dimensions` property.
 
-Now if we want to to calculate the `area` of the given shape we call `this.dimensions.shape()`, which delegates the action to the shape object that was passed in to calculate the area with the algorithm relevant to the given shape.
+Now if we want to calculate the `area` of the given shape we call `this.dimensions.shape()`, which delegates the action to the shape object that was passed in to calculate the area with the algorithm relevant to the given shape.
+
+## In Short...
+
+Object Composition is where we give the main object references to other objects and then this main object will delegate certain behaviours to those other objects.
