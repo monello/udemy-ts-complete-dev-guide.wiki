@@ -41,9 +41,19 @@ For this project, the `CsvFileReader` satisfies the interface so an object of th
 
 ## Mnemonic to help understand the differences
 
+![image](https://user-images.githubusercontent.com/187608/201457946-6aabea44-3bff-4f79-8c26-22524bc0aaf1.png)
+
+
 **Inheritance**: Characterized by an **"is a"** relationship between two classes
 From solution 1: `MatchReader` **is a** `CsvFileReader` because it has all the methods and properties (by way of inheritance) that `CsvFileReader` has
 
 
 **Composition**: Characterized by a **"has a"** relationship between two classes
-From solution 2: `MatchReader` **has a** reference to an outside class (in this case the `CsvFileReader` (by way of an interface) so when we use the `load()` method the actually work is delegated to the referenced class that can handle the special instructions specific to that file-type
+From solution 2: `MatchReader` **has a** reference to an outside class (in this case the `CsvFileReader` (by way of an interface) so when we use the `load()` method, the actual work is delegated to the referenced class that can handle the special instructions specific to that file-type
+
+![image](https://user-images.githubusercontent.com/187608/201458424-76e4c4e0-e261-4744-9e45-a584ed9201d8.png)
+
+Seems like a good solution so far... but what if we want a round shaped window, then the above suddenly doesn't work for anymore and we have to do the following.
+
+![image](https://user-images.githubusercontent.com/187608/201458574-010403e5-170f-4cdb-8045-b6da90291b66.png)
+
