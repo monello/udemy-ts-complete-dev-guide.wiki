@@ -69,3 +69,6 @@ Now if we want to calculate the `area` of the given shape we call `this.dimensio
 ## In Short...
 
 Object Composition is where we give the main object references to other objects and then this main object will delegate certain behaviours to those other objects.
+
+In TypeScript, we use `interfaces` to set up the "contract" between these classes, but the actual behaviours inside the delegated methods are specialized/specific to those objects.
+
