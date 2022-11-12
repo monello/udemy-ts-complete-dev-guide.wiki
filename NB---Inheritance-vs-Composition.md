@@ -57,3 +57,8 @@ Seems like a good solution so far... but what if we want a round-shaped window, 
 
 ![image](https://user-images.githubusercontent.com/187608/201458574-010403e5-170f-4cdb-8045-b6da90291b66.png)
 
+We could rather abandon the Inheritance idea and implement Composition
+
+![image](https://user-images.githubusercontent.com/187608/201459471-4f59395d-32e0-4eb2-b16c-3233da127567.png)
+
+
