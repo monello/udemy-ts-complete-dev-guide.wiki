@@ -11,5 +11,7 @@ Generate Fake data with Faker
 * [Github repo](https://github.com/faker-js/faker#typescript-support)
 * [Guide](https://fakerjs.dev/guide/)
 * [API Reference](https://fakerjs.dev/api/)
+
+NodeJS packages
 * [NodeJs Documentation](https://nodejs.org/api)
 * [NodeJs - fs.readFileSync()](https://nodejs.org/api/fs.html#fsreadfilesyncpath-options)
