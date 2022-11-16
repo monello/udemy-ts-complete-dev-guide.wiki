@@ -6,6 +6,7 @@
 * [Project 2 - Google Maps](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/03-Course-Notes---project:-maps)
 * [Project 3 - Generic Sorting Function](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/04-Course-Notes-project:-sort)
 * [Project 4 - Stats](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/05---Course-Notes---Project:-stats)
+* [Project 5 - Web Framework](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/06-Course-Notes---Project:-web)
 
 **Important Learning Points**
 * [General Strategy for Reusable Code in TS](https://github.com/monello/udemy-ts-complete-dev-guide/wiki/NB---General-Strategy-for-reusable-Code-in-TS)
