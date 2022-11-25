@@ -9,4 +9,5 @@ Example use of `Object.assign()` | In this commit you can see how to use `Object
 Interface Optional Properties | This commit show how to use the `?` operator to set properties in an interface as optional | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/20d2bec4ea208059e8df2cf354491aa7f6ba73eb)
 ... | _there are still a few notes to catch up on here_ | ...
 JSON Server | This commit shows how to set up a JSON Server locally to use during dev as a quick backend server | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/61ef3d386aa9f1ed9cca60983a9369555aab04ee)
+POST request | This commit shows how easy it is to create a new user record on the JSON Server database | [:octocat:](https://github.com/monello/udemy-ts-complete-dev-guide/commit/27c725eb7a94b96fb11bbcd631fe413d8c97f31e)
 
